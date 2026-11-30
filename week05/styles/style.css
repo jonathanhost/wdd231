@@ -1,0 +1,126 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #FFFFFF;
+    color: #111111;
+    font-family: "Roboto", sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #111111;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 2rem;
+}
+
+header img {
+    width: 150px;
+    height: auto;
+}
+
+h1, h2, h3 {
+    font-family: "Playfair Display", serif;
+}
+
+h2 {
+    color: #B71C1C;
+}
+
+main {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 1rem;
+}
+
+section {
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    border-bottom: 2px solid #FF3131;
+}
+
+footer {
+    background-color: #111111;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 1.5rem;
+}
+
+.color-palette {
+    display: grid;
+    gap: 0.5rem;
+    margin: 1.5rem 0;
+}
+
+.color-swatch {
+    text-align: center;
+    border: 1px solid #111111;
+    padding: 0.75rem;
+    border-radius: 5px;
+}
+
+.color-box {
+    height: 65px;
+    border: 1px solid #111111;
+    border-radius: 5px;
+}
+
+.brand-red {
+    background-color: #FF3131;
+}
+
+.black {
+    background-color: #111111;
+}
+
+.white {
+    background-color: #FFFFFF;
+}
+
+.dark-red {
+    background-color: #B71C1C;
+}
+
+.color-swatch p {
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.font-example {
+    padding: 1rem;
+    border: 1px solid #FF3131;
+    border-radius: 8px;
+    margin: 1rem 0;
+}
+
+.roboto-example {
+    font-family: "Roboto", sans-serif;
+}
+
+.roboto-example h3 {
+    font-family: "Roboto", sans-serif;
+}
+
+figure {
+    margin: 1.5rem 0 2rem;
+    padding: 1rem;
+    border: 1px solid #111111;
+    border-radius: 8px;
+    text-align: center;
+}
+
+figure img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+figcaption {
+    font-size: 0.9rem;
+    margin-top: 0.75rem;
+}
