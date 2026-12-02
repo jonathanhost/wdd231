@@ -82,7 +82,7 @@ header {
     outline-offset: -3px;
 }
 
-main {
+.home-main {
     margin: 0 auto;
     padding: 1rem;
 }
