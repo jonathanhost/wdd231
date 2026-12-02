@@ -11,16 +11,21 @@ main h1 {
 }
 
 #visitor-message {
-    text-align: center;
-    margin-bottom: 25px;
-    padding: 15px;
-    background-color: #f0f0f0;
-    border-radius: 8px;
+    max-width: 900px;
+    margin: 0 auto 30px;
+    padding: 18px 25px;
+    background-color: #f1f5f9;
+    border-left: 5px solid #1d3557;
+    border-radius: 6px;
+    color: #1d3557;
+    font-size: 1rem;
+    line-height: 1.6;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
 }
 
 #discover-container {
     display: grid;
-    grid-template-columns: 2fr;
+    grid-template-columns: 1fr;
     grid-template-areas:
         "card1"
         "card2"
@@ -34,18 +39,18 @@ main h1 {
 }
 
 .discover-card {
-    border: 1px solid #ccc;
-    border-radius: 8px;
-    padding: 15px;
-    background-color: #fff;
     display: flex;
     flex-direction: column;
     gap: 10px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #fff;
 }
 
 .discover-card h2 {
-    font-size: 1.3rem;
     margin: 0;
+    font-size: 1.3rem;
 }
 
 .discover-card figure {
@@ -66,8 +71,8 @@ main h1 {
 }
 
 .discover-card p {
-    line-height: 1.5;
     margin: 0;
+    line-height: 1.5;
 }
 
 .discover-card button {
@@ -115,22 +120,6 @@ main h1 {
     grid-area: card8;
 }
 
-
-#visitor-message {
-    max-width: 900px;
-    margin: 0 auto 30px;
-    padding: 18px 25px;
-    background-color: #f1f5f9;
-    border-left: 5px solid #1d3557;
-    border-radius: 6px;
-    color: #1d3557;
-    font-size: 1rem;
-    line-height: 1.6;
-    text-align: left;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
-}
-
-/* Medium screens */
 @media screen and (min-width: 641px) {
     #discover-container {
         grid-template-columns: repeat(2, 1fr);
@@ -143,7 +132,6 @@ main h1 {
     }
 }
 
-/* Large screens */
 @media screen and (min-width: 1025px) {
     #discover-container {
         grid-template-columns: repeat(4, 1fr);
@@ -152,7 +140,9 @@ main h1 {
             "card4 card5 card6 card6"
             "card7 card7 card8 card8";
     }
+}
 
+@media screen and (min-width: 641px) and (hover: hover) {
     .discover-card img {
         transition: transform 0.3s ease, filter 0.3s ease;
     }
